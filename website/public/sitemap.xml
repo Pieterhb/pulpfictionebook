@@ -1,12 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Main Homepage & Full Vintage Library Collection -->
   <url>
     <loc>https://pdf.softcoverbooks.co.za/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/ebook-reader.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/sahara-avontuur-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_14.jpg</image:loc>
       <image:title>SAHARA AVONTUUR OMNIBUS - 3 EBOEKE - By Francois Alwyn Venter</image:title>
@@ -212,6 +223,12 @@
       <image:title>DIE GEHEIM VAN FORT LAVAL - By Francois Alwyn Venter</image:title>
       <image:caption>DIE GEHEIM VAN FORT LAVAL</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/sahara-adventure-series/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_202.jpg</image:loc>
       <image:title>SAHARA ADVENTURE BOX SET - 3 EBOOKS - By Francois Alwyn Venter</image:title>
@@ -417,26 +434,56 @@
       <image:title>THE SECRET OF FORT LAVAL - By Francois Alwyn Venter</image:title>
       <image:caption>THE SECRET OF FORT LAVAL</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/serie-aventure-sahara-french/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_7.jpg</image:loc>
       <image:title>LA SORCIERE DU SAHARA - By Francois Alwyn Venter</image:title>
       <image:caption>LA SORCIERE DU SAHARA</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/serie-avventure-sahara-italian/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_4.jpg</image:loc>
       <image:title>LA STREGA DEL SAHARA - By Francois Alwyn Venter</image:title>
       <image:caption>LA STREGA DEL SAHARA</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/sahara-abenteuer-reine-german/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_5.jpg</image:loc>
       <image:title>HEXE DER SAHARA - By Francois Alwyn Venter</image:title>
       <image:caption>HEXE DER SAHARA</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/serie-aventure-sahara-spanish/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_6.jpg</image:loc>
       <image:title>LA BRUJA DEL SAHARA - By Francois Alwyn Venter</image:title>
       <image:caption>LA BRUJA DEL SAHARA</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/die-buiter-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_183.jpg</image:loc>
       <image:title>1. DIE BUITER OMNIBUS - 3 EBOEKE - By Gerrie Radlof</image:title>
@@ -487,6 +534,12 @@
       <image:title>DIE BUITER SEËVIER - By Gerrie Radlof</image:title>
       <image:caption>DIE BUITER SEËVIER</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/the-masked-robber-series/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_182.jpg</image:loc>
       <image:title>1. THE MASKED ROBBER BOX SET - 3 EBOOKS - By Gerrie Radlof</image:title>
@@ -537,6 +590,12 @@
       <image:title>THE MASKED ROBBER PREVAILS - By Gerrie Radlof</image:title>
       <image:caption>THE MASKED ROBBER PREVAILS</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/die-swart-luiperd-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_125.jpg</image:loc>
       <image:title>GEMASKERDE MOORDENAARS - By Braam le Roux</image:title>
@@ -887,6 +946,12 @@
       <image:title>DIE VERLORE STAM - By Francois Alwyn Venter</image:title>
       <image:caption>DIE VERLORE STAM</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/the-black-leopard-series/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_13.jpg</image:loc>
       <image:title>MASKED MURDERERS - By Braam le Roux</image:title>
@@ -917,6 +982,12 @@
       <image:title>THE GALLOWS IN THE JUNGLE - By Braam le Roux</image:title>
       <image:caption>THE GALLOWS IN THE JUNGLE</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/oloff-die-seerower-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_203.jpg</image:loc>
       <image:title>OLOFF DIE SEEROWER OMNIBUS - 3 EBOEKE - By Gerrie Radlof</image:title>
@@ -1042,6 +1113,12 @@
       <image:title>KAPERS OP DIE KIM - By Gerrie Radlof</image:title>
       <image:caption>KAPERS OP DIE KIM</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/oloff-the-pirate-series/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_201.jpg</image:loc>
       <image:title>OLOFF THE PIRATE BOX SET - 3 EBOOKS - By Gerrie Radlof</image:title>
@@ -1167,6 +1244,12 @@
       <image:title>BLACK SAILS ON THE HORIZON - By Gerrie Radlof</image:title>
       <image:caption>BLACK SAILS ON THE HORIZON</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/woeste-laeveld-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_241.jpg</image:loc>
       <image:title>VLAM VAN DIE LAEVELD - By Dewald Brink &amp; Braam le Roux</image:title>
@@ -1207,6 +1290,12 @@
       <image:title>RUITERS VAN DIE DOOD - By Braam le Roux</image:title>
       <image:caption>RUITERS VAN DIE DOOD</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/wild-lowveld-series/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_317.jpg</image:loc>
       <image:title>FLAME OF THE LOWVELD - By Dewald Brink &amp; Braam le Roux</image:title>
@@ -1247,6 +1336,12 @@
       <image:title>RIDERS OF DEATH - By Braam le Roux</image:title>
       <image:caption>RIDERS OF DEATH</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/oerwoudvalk-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_111.jpg</image:loc>
       <image:title>1. OERWOUDVALK OMNIBUS - 3 EBOEKE - By Andreas du Plessis</image:title>
@@ -1287,6 +1382,12 @@
       <image:title>LAND VAN DIE VAMPIERE - By Andreas du Plessis</image:title>
       <image:caption>LAND VAN DIE VAMPIERE</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/jungle-hawk-series/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_191.jpg</image:loc>
       <image:title>JUNGLE HAWK BOX SET - 3 EBOOKS - By Andreas du Plessis</image:title>
@@ -1327,6 +1428,12 @@
       <image:title>LAND OF THE VAMPIRES - By Andreas du Plessis</image:title>
       <image:caption>LAND OF THE VAMPIRES</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/sa-polisie-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_145.jpg</image:loc>
       <image:title>NAG VAN GEEN GENADE - By Gerrie Radlof</image:title>
@@ -1477,6 +1584,12 @@
       <image:title>RIETE IN DIE WIND - By Braam le Roux</image:title>
       <image:caption>RIETE IN DIE WIND</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/sa-police-series/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_164.jpg</image:loc>
       <image:title>NIGHT OF NO MERCY - By Gerrie Radlof</image:title>
@@ -1537,6 +1650,12 @@
       <image:title>THE BARON OF THE NAMIB - By Francois Alwyn Venter</image:title>
       <image:caption>THE BARON OF THE NAMIB</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/sahara-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_124.jpg</image:loc>
       <image:title>BLOEDSPORE IN DIE SAHARA - By Sandbergh Beyers</image:title>
@@ -1602,6 +1721,12 @@
       <image:title>GIL IN DIE NAG - By Sandbergh Beyers</image:title>
       <image:caption>GIL IN DIE NAG</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/sahara-series/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_223.jpg</image:loc>
       <image:title>BLOOD TRAILS IN THE SAHARA - By Sandbergh Beyers</image:title>
@@ -1667,6 +1792,12 @@
       <image:title>SCREAM AT NIGHT - By Sandbergh Beyers</image:title>
       <image:caption>SCREAM AT NIGHT</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/maagd-van-die-see-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_199.jpg</image:loc>
       <image:title>MAAGD VAN DIE SEE OMNIBUS - 3 EBOEKE - By Pieter Haasbroek</image:title>
@@ -1717,6 +1848,12 @@
       <image:title>DIE GEHEIM VAN DIE SLUISKERK - By Francois Alwyn Venter</image:title>
       <image:caption>DIE GEHEIM VAN DIE SLUISKERK</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/red-ruby-series/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_200.jpg</image:loc>
       <image:title>RED RUBY BOX SET - 3 EBOOKS - By Box Set - 3 Ebooks</image:title>
@@ -1767,6 +1904,12 @@
       <image:title>WHISPERS OF THE SUNKEN SHIP - By Francois Alwyn Venter</image:title>
       <image:caption>WHISPERS OF THE SUNKEN SHIP</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/tamar-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_108.jpg</image:loc>
       <image:title>TAMAR VAN DIE WOUD - By Gerrie Radlof</image:title>
@@ -1777,6 +1920,12 @@
       <image:title>TAMAR EN DIE INDRINGERS - By Gerrie Radlof</image:title>
       <image:caption>TAMAR EN DIE INDRINGERS</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/tamar-series/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_110.jpg</image:loc>
       <image:title>TAMAR OF THE FOREST - By Gerrie Radlof</image:title>
@@ -1787,6 +1936,12 @@
       <image:title>TAMAR AND THE INVADERS - By Gerrie Radlof</image:title>
       <image:caption>TAMAR AND THE INVADERS</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/swerwer-speurder-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_172.jpg</image:loc>
       <image:title>VREES VANNAG - By Gerrie Radlof</image:title>
@@ -1867,6 +2022,12 @@
       <image:title>TWEE RYE SPORE - By Gys van Graan</image:title>
       <image:caption>TWEE RYE SPORE</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/wanderer-detective-series/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_153.jpg</image:loc>
       <image:title>FEAR TONIGHT - By Gerrie Radlof</image:title>
@@ -1912,6 +2073,12 @@
       <image:title>GERM OF DEATH - By Gerrie Radlof</image:title>
       <image:caption>GERM OF DEATH</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/ryk-schoonraad-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_103.jpg</image:loc>
       <image:title>VUILSPEL OP DIE VLAKTES - By Francois Alwyn Venter</image:title>
@@ -1932,6 +2099,12 @@
       <image:title>VREEMDE VROU IN DIE WILDERNIS - By Francois Alwyn Venter</image:title>
       <image:caption>VREEMDE VROU IN DIE WILDERNIS</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/ryk-schoonraad-series/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_107.jpg</image:loc>
       <image:title>SECRETS ON THE PLAINS - By Francois Alwyn Venter</image:title>
@@ -1952,6 +2125,12 @@
       <image:title>STRANGE WOMAN IN THE WILDERNESS - By Francois Alwyn Venter</image:title>
       <image:caption>STRANGE WOMAN IN THE WILDERNESS</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/jaap-zeeman-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_343.jpg</image:loc>
       <image:title>VERSKRIKKING VAN SUMA - By Frans Gericke</image:title>
@@ -1982,6 +2161,12 @@
       <image:title>SWART KAPERSKIP - By Frans Gericke</image:title>
       <image:caption>SWART KAPERSKIP</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/ruimte-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_348.jpg</image:loc>
       <image:title>MARSNIK III - By Marinus Keet</image:title>
@@ -2007,6 +2192,12 @@
       <image:title>ORDE VAN KREON - By Marinus Keet</image:title>
       <image:caption>ORDE VAN KREON</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/henk-human-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_354.jpg</image:loc>
       <image:title>DIE ENSLIN KRISIS - By Jef van Staden</image:title>
@@ -2037,6 +2228,12 @@
       <image:title>DIE ROEKELOSE MANNEKYN - By Jef van Staden</image:title>
       <image:caption>DIE ROEKELOSE MANNEKYN</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/simon-rand-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_336.jpg</image:loc>
       <image:title>DIE BREINDUIWELS - By Jef van Staden</image:title>
@@ -2072,6 +2269,12 @@
       <image:title>DIE GRAVITON KRISIS - By Jef van Staden</image:title>
       <image:caption>DIE GRAVITON KRISIS</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/spioenasie-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_486.jpg</image:loc>
       <image:title>DIE PROFEET - By Gerrie Radlof</image:title>
@@ -2102,6 +2305,12 @@
       <image:title>DIE GESKEURDE VALSKERM - By Gerrie Radlof</image:title>
       <image:caption>DIE GESKEURDE VALSKERM</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/temmers-van-die-woestyn-reeks/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_411.jpg</image:loc>
       <image:title>DIE BEKENDE VREEMDELING - By Braam le Roux</image:title>
@@ -2297,6 +2506,12 @@
       <image:title>DIE ROOI DUIWEL - By Braam le Roux</image:title>
       <image:caption>DIE ROOI DUIWEL</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/ai-stories/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_319.jpg</image:loc>
       <image:title>TWO WESTERN COWBOY SALOON FIGHTS - By Artificial Intelligence</image:title>
@@ -2312,6 +2527,12 @@
       <image:title>SCARY WESTERN SHORT STORIES - By Artificial Intelligence</image:title>
       <image:caption>SCARY WESTERN SHORT STORIES</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/enkel-stories/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_204.jpg</image:loc>
       <image:title>MOORD AAN BOORD SKIP - By Francois Alwyn Venter</image:title>
@@ -2367,6 +2588,12 @@
       <image:title>DIE MAN VAN VENUS - By Jef van Staden</image:title>
       <image:caption>DIE MAN VAN VENUS</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/single-stories/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_123.jpg</image:loc>
       <image:title>THE FATEFUL DATE - By Francois Alwyn Venter</image:title>
@@ -2412,6 +2639,12 @@
       <image:title>JOP - DOES NOT LIE IN BED ALL DAY. - By Chris Opperman</image:title>
       <image:caption>JOP - DOES NOT LIE IN BED ALL DAY.</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/pieter-haasbroek-stories/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_318.jpg</image:loc>
       <image:title>UNFORESEEN ENCOUNTER - By Pieter Haasbroek</image:title>
@@ -2447,11 +2680,23 @@
       <image:title>VYF SAHARA WOESTYN KORTVERHALE - By Pieter Haasbroek</image:title>
       <image:caption>VYF SAHARA WOESTYN KORTVERHALE</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/other/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_337.jpg</image:loc>
       <image:title>MOOIPLAAS - By Christo Juan Malan</image:title>
       <image:caption>MOOIPLAAS</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://pdf.softcoverbooks.co.za/social-media/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://pdf.softcoverbooks.co.za/images/covers/cover_492.jpg</image:loc>
       <image:title>HOW TO EARN $100 A DAY - By Pieter Haasbroek</image:title>

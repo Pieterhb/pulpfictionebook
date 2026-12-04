@@ -23,8 +23,13 @@
   Content-Type: text/plain; charset=utf-8
   X-Content-Type-Options: nosniff
 
-# 5. Bing IndexNow Verification File
+# 5. Bing IndexNow Verification Files
 /fee097ac8b8c4f9ab8b43be1b0eda384.txt
+  Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: noindex
+  X-Content-Type-Options: nosniff
+
+/e6b44d6766614ba9b455ea2a1eda494d.txt
   Content-Type: text/plain; charset=utf-8
   X-Robots-Tag: noindex
   X-Content-Type-Options: nosniff
