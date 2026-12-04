@@ -245,6 +245,35 @@ p { font-size: 1rem; color: var(--text-muted); margin-bottom: 1rem; }
   box-shadow: inset 0 0 15px rgba(232, 160, 32, 0.08);
 }
 
+/* Sidebar Free eBook Reader Link */
+.nav-list li a.nav-reader-link {
+  color: #fff5f5;
+  background: linear-gradient(90deg, rgba(185, 28, 28, 0.38), rgba(127, 29, 29, 0.24));
+  border-left: 4px solid #ef4444;
+  margin-bottom: 0.65rem;
+  border-radius: 0 8px 8px 0;
+  font-weight: 700;
+  padding: 0.72rem 1.25rem 0.72rem 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.nav-list li a.nav-reader-link:hover {
+  color: #ffffff;
+  background: linear-gradient(90deg, rgba(220, 38, 38, 0.58), rgba(153, 27, 27, 0.42));
+  border-left-color: #f87171;
+}
+
+.nav-list li a.nav-reader-link .reader-free-badge {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  background: #ef4444;
+  color: #ffffff;
+  padding: 0.15rem 0.48rem;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
 .nav-list li a .count {
   font-size: 0.75rem;
   background: rgba(255,255,255,0.1);
@@ -522,6 +551,87 @@ p { font-size: 1rem; color: var(--text-muted); margin-bottom: 1rem; }
 
 .cta-store-btn:hover .cta-arrow {
   transform: translateX(4px);
+}
+
+/* ========== HERO FREE READER PILL ========== */
+.hero-reader-cta-wrap {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 1.15rem;
+}
+
+.cta-reader-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  padding: 0.72rem 1.55rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #991b1b, #7f1d1d);
+  border: 1px solid rgba(239, 68, 68, 0.65);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.96rem;
+  box-shadow: 0 6px 20px rgba(185, 28, 28, 0.28);
+  transition: all 0.25s ease;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.cta-reader-pill:hover {
+  background: linear-gradient(135deg, #b91c1c, #991b1b);
+  border-color: #f87171;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(220, 38, 38, 0.42);
+}
+
+.cta-reader-pill:hover .cta-arrow {
+  transform: translateX(4px);
+}
+
+.cta-reader-badge {
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #fde68a;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  padding: 0.16rem 0.5rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+}
+
+.cta-reader-icon {
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.cta-reader-label {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.cta-reader-sub {
+  color: rgba(255, 241, 242, 0.78);
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding-left: 0.4rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+@media (max-width: 640px) {
+  .cta-reader-pill {
+    width: 100%;
+    border-radius: 12px;
+    padding: 0.75rem 1rem;
+    gap: 0.45rem;
+  }
+  .cta-reader-sub {
+    display: none;
+  }
 }
 
 /* ========== STATS BANNER (4 COLUMNS) ========== */
