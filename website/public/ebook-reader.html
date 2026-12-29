@@ -840,7 +840,7 @@
     }
     .pdf-page-wrap canvas { display: block; }
     .pdf-theme-sepia .pdf-page-wrap { filter: sepia(0.35) brightness(0.95) contrast(0.96); }
-    /* dark and oled themes: no color filter — PDF pages render with their natural colors.
+    /* dark and oled themes: no color filter  -  PDF pages render with their natural colors.
        A dark stage background already provides contrast. Use sepia for a warm tint instead. */
 
     /* PDF.js TextLayer */
@@ -1516,7 +1516,7 @@
     el._timer = setTimeout(() => el.classList.remove('show'), 2600);
   };
 
-  // Toast with an Undo button — stays for 5 s or until clicked
+  // Toast with an Undo button  -  stays for 5 s or until clicked
   const showLangSwitchToast = (msg, undoLang) => {
     const el = $('toast');
     el.innerHTML = `${msg}<span class="toast-undo" id="toastUndoBtn">Undo</span>`;
@@ -1535,7 +1535,7 @@
     return null; // metadata extraction happens async in extractQuickMetadata
   }
 
-  // Detect language of text — returns 'af', 'en', or null (inconclusive)
+  // Detect language of text  -  returns 'af', 'en', or null (inconclusive)
   function detectTextLang(text) {
     if (!text || text.length < 20) return null;
     const lower = text.toLowerCase();
@@ -1794,7 +1794,7 @@
         data: buffer
       };
 
-      // ── Auto language detection — runs FIRST before anything else ────────
+      // ── Auto language detection  -  runs FIRST before anything else ────────
       // Detect from raw buffer before epub.js or pdfjs touches it
       try { await detectAndSwitchLang(record); } catch (_) {}
       // ───────────────────────────────────────────────────────────────────
@@ -1819,7 +1819,7 @@
         const zip = await JSZip.loadAsync(record.data.slice(0));
         console.log('[LangDetect] ZIP loaded, files:', Object.keys(zip.files).slice(0,10).join(', '));
 
-        // 1. FIRST: scan actual XHTML text — most reliable, metadata is often wrong
+        // 1. FIRST: scan actual XHTML text  -  most reliable, metadata is often wrong
         const allFiles = Object.keys(zip.files);
         const xhtmlNames = allFiles
           .filter(n => /\.(xhtml|html|htm)$/i.test(n) && !/toc|nav|cover/i.test(n))
@@ -1915,8 +1915,8 @@
       applyLang(detected);
       showLangSwitchToast(
         detected === 'af'
-          ? '🇿🇦 Afrikaans e-boek opgespoor — oorgeskakel na AF'
-          : '🇬🇧 English ebook detected — switched to EN',
+          ? '🇿🇦 Afrikaans e-boek opgespoor  -  oorgeskakel na AF'
+          : '🇬🇧 English ebook detected  -  switched to EN',
         prevLang
       );
     }
@@ -2010,7 +2010,7 @@
 
     const ch1 = `<?xml version="1.0" encoding="utf-8"?>
 <html xmlns="http://www.w3.org/1999/xhtml"><head><title>Chapter 1: Midnight at Fort Ouargla</title></head><body>
-<h1>Chapter 1: Midnight at Fort Ouargla</h1>
+<h2>Chapter 1: Midnight at Fort Ouargla</h2>
 <p><em>A Panther eBook Reader Sample &#8211; Classic Pulp Adventure</em></p>
 <p>The desert wind howled across the ramparts of Fort Ouargla like a starving jackal. Captain Jacques Moreau adjusted his kepi, peering out over the moonlit dunes where only hours ago a camel courier had collapsed with a single bloodstained dispatch.</p>
 <p>"They come before dawn, mon capitaine," whispered Sergeant Pietersen, checking the breech of his Lebel rifle. The tall South African volunteer had survived three campaigns across the Sahara, yet even his knuckles whitened around the walnut stock.</p>
@@ -2019,7 +2019,7 @@
 
     const ch2 = `<?xml version="1.0" encoding="utf-8"?>
 <html xmlns="http://www.w3.org/1999/xhtml"><head><title>Chapter 2: The Crimson Compass</title></head><body>
-<h1>Chapter 2: The Crimson Compass</h1>
+<h2>Chapter 2: The Crimson Compass</h2>
 <p>Deep beneath the ruined kasbah lay a brass astrolabe stained with centuries of desert ochre. Whoever held the Crimson Compass could navigate the salt flats of Tanezrouft without losing a single horseman to the mirage.</p>
 <p>Pietersen knelt beside the stone altar, brushing away drifts of fine golden dust. "Look at the engraving, Captain. It's not Arabic &#8211; it's Phoenician."</p>
 <p>Outside, hooves thundered against the limestone gate. The ambush had begun.</p>
@@ -2027,7 +2027,7 @@
 
     const ch3 = `<?xml version="1.0" encoding="utf-8"?>
 <html xmlns="http://www.w3.org/1999/xhtml"><head><title>Chapter 3: Victory Over the Dunes</title></head><body>
-<h1>Chapter 3: Victory Over the Dunes</h1>
+<h2>Chapter 3: Victory Over the Dunes</h2>
 <p>When the first amber rays broke across the horizon, the raiders scattered into the canyon mist. Moreau sheathed his saber and looked back toward the quiet oasis.</p>
 <p><em>Want hundreds more vintage desert adventures, swashbucklers, and classic South African pulp fiction?</em></p>
 <p>Visit <a href="https://ebooks.softcoverbooks.co.za/">ebooks.softcoverbooks.co.za</a> to explore free eBooks and classic vintage pulp fiction &#8211; or drop your own EPUB, PDF, AZW3, or MOBI files straight into Panther eBook Reader!</p>

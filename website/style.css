@@ -1826,3 +1826,15 @@ p { font-size: 1rem; color: var(--text-muted); margin-bottom: 1rem; }
   z-index: 10;
   box-shadow: 0 2px 4px rgba(0,0,0,0.5);
 }
+
+/* Series Author Byline (under unique series H1) */
+.hub-author-byline {
+  font-size: 1.05rem;
+  color: var(--text-muted, #c8b8a6);
+  margin: 0.25rem 0 0.5rem;
+  letter-spacing: 0.02em;
+}
+.hub-author-byline strong {
+  color: #f59e0b;
+  font-weight: 600;
+}

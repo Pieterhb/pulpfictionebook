@@ -3,19 +3,19 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://pdf.softcoverbooks.co.za/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/ebook-reader.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/sahara-avontuur-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -226,7 +226,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/sahara-adventure-series/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -437,7 +437,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/serie-aventure-sahara-french/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -448,7 +448,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/serie-avventure-sahara-italian/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -459,7 +459,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/sahara-abenteuer-reine-german/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -470,7 +470,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/serie-aventure-sahara-spanish/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -481,7 +481,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/die-buiter-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -537,7 +537,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/the-masked-robber-series/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -593,7 +593,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/die-swart-luiperd-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -949,7 +949,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/the-black-leopard-series/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -985,7 +985,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/oloff-die-seerower-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1116,7 +1116,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/oloff-the-pirate-series/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1247,7 +1247,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/woeste-laeveld-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1293,7 +1293,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/wild-lowveld-series/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1339,7 +1339,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/oerwoudvalk-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1385,7 +1385,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/jungle-hawk-series/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1431,7 +1431,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/sa-polisie-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1587,7 +1587,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/sa-police-series/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1653,7 +1653,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/sahara-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1724,7 +1724,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/sahara-series/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1795,7 +1795,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/maagd-van-die-see-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1851,7 +1851,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/red-ruby-series/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1907,7 +1907,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/tamar-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1923,7 +1923,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/tamar-series/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -1939,7 +1939,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/swerwer-speurder-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2025,7 +2025,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/wanderer-detective-series/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2076,7 +2076,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/ryk-schoonraad-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2102,7 +2102,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/ryk-schoonraad-series/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2128,7 +2128,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/jaap-zeeman-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2164,7 +2164,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/ruimte-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2195,7 +2195,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/henk-human-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2231,7 +2231,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/simon-rand-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2272,7 +2272,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/spioenasie-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2308,7 +2308,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/temmers-van-die-woestyn-reeks/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2509,7 +2509,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/ai-stories/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2530,7 +2530,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/enkel-stories/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2591,7 +2591,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/single-stories/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2642,7 +2642,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/pieter-haasbroek-stories/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2683,7 +2683,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/other/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -2694,7 +2694,7 @@
   </url>
   <url>
     <loc>https://pdf.softcoverbooks.co.za/social-media/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
